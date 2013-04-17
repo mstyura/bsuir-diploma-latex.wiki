@@ -1,0 +1,1 @@
+Welcome to the bsuir-diploma-latex wiki!
