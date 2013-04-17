@@ -1,1 +1,1 @@
-Welcome to the bsuir-diploma-latex wiki!
+* **[Назначение файлов](Назначение файлов)**
